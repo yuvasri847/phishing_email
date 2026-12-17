@@ -1,0 +1,18 @@
+Logistic Regression: test accuracy=0.9437, 5-fold CV=0.9563
+Random Forest: test accuracy=0.9375, 5-fold CV=0.9477
+
+Best model: Logistic Regression
+Accuracy: 0.9437
+
+Confusion matrix [[TN FP],[FN TP]]:
+[[150  12]
+ [  6 152]]
+
+              precision    recall  f1-score   support
+
+        Safe       0.96      0.93      0.94       162
+    Phishing       0.93      0.96      0.94       158
+
+    accuracy                           0.94       320
+   macro avg       0.94      0.94      0.94       320
+weighted avg       0.94      0.94      0.94       320
